@@ -1,6 +1,6 @@
 const prefix='koro:'+self.registration.scope+':'
-const version=prefix+'6b6dae10673d7a5b'
-const files=["./","README.md","icon-180.png","icon-192.png","icon-512.png","short-courses.pdf","manifest.webmanifest","core.js","NOTICE.txt","reader.js","studio.js","index.html","studio.html","measure.html"]
+const version=prefix+'f1a287107de01926'
+const files=["./","preview-big.webp","preview-roll.webp","preview-snake.webp","preview-gate.webp","preview-zig.webp","preview-loop.webp","preview-slide.webp","preview-hop.webp","README.md","icon-180.png","icon-192.png","icon-512.png","short-courses.pdf","base.pdf","manifest.webmanifest","core.js","NOTICE.txt","reader.js","studio.js","index.html","studio.html","measure.html"]
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(version)
  await cache.addAll(files.map(f=>new Request(new URL(f,self.registration.scope),{cache:'reload'})))
