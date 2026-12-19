@@ -1,5 +1,5 @@
 const prefix='koro:'+self.registration.scope+':'
-const version=prefix+'edfd4bb5d02a1785'
+const version=prefix+'75544bf3c29ad2cc'
 const files=["./","preview-big.webp","preview-roll.webp","preview-snake.webp","preview-gate.webp","preview-zig.webp","preview-loop.webp","preview-slide.webp","preview-hop.webp","preview-part-A.webp","preview-part-B.webp","preview-part-C.webp","preview-part-D.webp","preview-part-E.webp","preview-part-F.webp","preview-part-G.webp","preview-part-H.webp","preview-part-I.webp","preview-part-J.webp","preview-part-K.webp","preview-part-L.webp","README.md","icon-180.png","icon-192.png","icon-512.png","short-courses.pdf","base.pdf","big-goal.pdf","big-measure.pdf","manifest.webmanifest","core.js","physics.js","NOTICE.txt","reader.js","studio.js","index.html","studio.html","measure.html"]
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(version)
