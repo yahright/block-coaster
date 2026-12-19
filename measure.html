@@ -4,12 +4,12 @@
 @page{size:A4;margin:13mm 15mm}@media print{body{font-size:10pt;background:white;padding:0;print-color-adjust:exact}header,#summary,button,.editonly{display:none}.page{break-after:page}.page:last-child{break-after:auto}.panes{grid-template-columns:1fr 1fr}.pane{padding:10px}h1{font-size:19pt}.photo{aspect-ratio:735/200;background-position:5% 92.5%}input{font-size:12pt}svg{max-height:125px}.numbers{gap:3px 10px}.info{font-size:9.5pt}.key td{font-size:10.5pt}}
 </style></head><body>
 <header><a href="./">← 手帳へ</a><button onclick="window.print()">印刷</button></header>
-<section class="editonly tip"><b>実物の写真から読んだ目安</b><p>突起間隔 約12 mm、厚 約15 mm、薄 約7.5 mm。板の厚さとレールの落差は仮です。うず皿の外形は約70 mm角、穴は約20〜23 mm。</p><p>５間隔、厚・薄５個分、板の厚さを入力すると「３Ｄ部品」の形に反映します。確認できた値だけ記入してください。</p><p><b>十字の溝も確認できました。</b> 完成写真は不要です。まずは箱の短い坂を１本だけ組み、実際に合う高さを確かめられます。</p></section><div class="page"><h1>部品を測るときの撮影例</h1>
+<section class="editonly tip"><b>厚１個 ＝ 薄２個　／　板１枚 ＝ 薄１個</b><p>この関係は確認済みです。厚・薄・板の再測定は不要です。大コースには、直線の両端がどこにはまるか、支えに何個ずつ使うかが役立ちます。</p><a href="./big-measure.pdf" target="_blank" rel="noopener">定規なしで確認する２枚の撮り方</a><p>寸法は任意です。３Ｄ部品には「厚５個」「薄５個」「板１枚」の順で最初に有効な値を使い、ほかは上記の比率で換算します。未入力なら写真から推定した厚１個 15 mm、薄１個 7.5 mm を使用します。</p></section><div class="page"><h1>任意の採寸と撮影例</h1>
 <p>ブロックスライダー BIG　／　部品の形・間隔・高さの記録</p>
 <div class="tip">組み始める前で大丈夫。同じ形は１個ずつで十分です。組み上がっている場合は、崩さずに２ページ目へ。</div>
 <div class="pane"><label><input type="checkbox"><b>01　真上から表</b>　板・厚・薄、長いレール４種、短い溝４種、うず皿、玉。左右の曲線は両方並べる。</label>
 <label><input type="checkbox"><b>02　真上から裏</b>　同じ並びのまま裏返す。裏の穴とレール両端の爪が見えるように。玉は表の１枚だけで十分。</label>
-<label><input type="checkbox"><b>03　高さを真横から</b>　厚５個、薄５個を別々に積み、板１枚と並べる。定規を立て、継ぎ目にピントを合わせる。</label>
+<label><input type="checkbox"><b>03　高さを真横から</b>　厚５個、薄５個、板１枚のどれか１つで十分です。</label>
 <label><input type="checkbox"><b>04　直線レールを真横から</b>　溝を上にし、両端の下まで画面に入れる。傾いてしまうときは無理に水平にせず、支えも写す。</label></div>
 <h2>測る場所　／　数字は分かる所だけでOK</h2>
 <div class="panes"><div class="pane"><h3>大きな板を真上から</h3>
@@ -21,11 +21,11 @@
 <div class="numbers"><label>５間隔 <input inputmode="decimal" id="pitch"> mm</label><label>横 <input inputmode="decimal" id="width"> mm</label><label>縦 <input inputmode="decimal" id="depth"> mm</label></div></div>
 <div class="pane"><h3>厚・薄・板を真横から</h3>
 <svg viewBox="0 0 300 170" fill="#17354a"><path d="M8 145H292" stroke="#17354a" stroke-width="2"/>
-<g fill="#a4d5cd" stroke="#1f6563"><path d="M42 145V35H94V145ZM42 57h52M42 79h52M42 101h52M42 123h52M139 145V100H191V145ZM139 109h52M139 118h52M139 127h52M139 136h52M221 145V132H287V145Z"/></g>
-<path d="M50 35v-7h12v7m11 0v-7h12v7M147 100v-7h12v7m11 0v-7h12v7M228 132v-7h12v7m10 0v-7h12v7m9 0v-7h12v7" fill="#729d9b"/>
-<path d="M24 35H42M29 35v110m-5 0h12M121 100h18M126 100v45m-5 0h12M203 132h18M208 132v13m-5 0h12" stroke="#b44621" stroke-width="2"/><text x="113" y="20" font-size="14">突起は含めない</text><path d="M109 16L83 29" stroke="#17354a"/>
+<g fill="#a4d5cd" stroke="#1f6563"><path d="M42 145V35H94V145ZM42 57h52M42 79h52M42 101h52M42 123h52M139 145V90H191V145ZM139 101h52M139 112h52M139 123h52M139 134h52M221 145V134H287V145Z"/></g>
+<path d="M50 35v-7h12v7m11 0v-7h12v7M147 90v-7h12v7m11 0v-7h12v7M228 134v-7h12v7m10 0v-7h12v7m9 0v-7h12v7" fill="#729d9b"/>
+<path d="M24 35H42M29 35v110m-5 0h12M121 90h18M126 90v55m-5 0h12M203 134h18M208 134v11m-5 0h12" stroke="#b44621" stroke-width="2"/><text x="113" y="20" font-size="14">突起は含めない</text><path d="M109 16L83 29" stroke="#17354a"/>
 <text x="48" y="164">厚 ×5</text><text x="143" y="164">薄 ×5</text><text x="237" y="164">板 ×1</text></svg>
-<p>机から最上段の平らな面まで。きちんとはめた状態で柱ごとの合計を測ります。板は１枚。高さの比率は例です。</p>
+<p>机から最上段の平らな面まで。きちんとはめた状態で柱ごとの合計を測ります。板は１枚。いずれか１つの数値で換算できます。</p>
 <div class="numbers"><label>厚５個 <input inputmode="decimal" id="thick"> mm</label><label>薄５個 <input inputmode="decimal" id="thin"> mm</label><label>板１枚 <input inputmode="decimal" id="plate"> mm</label></div></div></div>
 <p class="info">撮影のコツ　白か無地の紙に置き、１倍の標準カメラで真正面から。定規の０と目盛りが読めるよう、測る面のすぐ横に並べます。光が反射したら照明の位置を変えます。図は実寸ではありません。</p></div>
 <div class="page"><h1>組む途中で、ここを残す</h1><div class="tip">すでに完成していたら、ゴールを手前にして真上・正面・左・右から１枚ずつ。できれば背面と、下からのぞいた皿の出口も。分解は不要です。</div>
