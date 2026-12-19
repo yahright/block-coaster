@@ -1,5 +1,5 @@
 const prefix='koro:'+self.registration.scope+':'
-const version=prefix+'60dffb0341dac9a9'
+const version=prefix+'6b6dae10673d7a5b'
 const files=["./","README.md","icon-180.png","icon-192.png","icon-512.png","short-courses.pdf","manifest.webmanifest","core.js","NOTICE.txt","reader.js","studio.js","index.html","studio.html","measure.html"]
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(version)
