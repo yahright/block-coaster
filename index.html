@@ -53,6 +53,15 @@ body.simple{background:white}
 .simple #stage{grid-area:1/2/3/3}.badge img{height:34px}#artNav #bookNumber{min-width:60px;font-size:14px}
 #artNav .pageArrows button{height:44px;min-width:40px}
 }
+
+#artBar .pieces{align-items:center;justify-content:space-between}
+#artBar .gridCell{color:#385960;font:700 16px Arial}
+#artBar #chapter{font:700 15px Arial;color:#42666a;background:white}
+#artNav .bookTools [aria-pressed=true]{background:#dcf3ec;color:#08584f}
+.phaseLinks{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0}
+.phaseLinks button{padding:6px 1px;display:grid;gap:4px;font:16px Arial}
+.phaseLinks small{font-size:11px;color:inherit}
+@media(orientation:landscape) and (max-height:530px){#artNav .bookTools{gap:0}#artNav .bookTools button{min-width:36px;padding:4px}#artBar .gridCell{display:none}#artBar #chapter{font-size:12px;height:24px}}
 </style></head><body><header><b><img src="icon-180.png" alt="">ころころ工房</b><div><button onclick="miniMenu()">コース一覧</button> <button onclick="showPart('E')">３Ｄ部品</button> <button onclick="menu()">目次 ☰</button></div></header><div class="progress"><div id="meter"></div></div><main id="reader"></main><footer><button id="prev" onclick="turn(-1)">← 戻る</button><button class="navinfo" id="pg" onclick="selected==='MINI'?miniContents():menu()"></button><button id="next" class="primary" onclick="turn(1)">次へ →</button></footer>
 <dialog id="modal"><div class="row"><h2 id="mt"></h2><button onclick="$('modal').close()">閉じる ×</button></div><div id="body"></div></dialog>
 <script src="./core.js"></script><script src="./reader.js"></script></body></html>
