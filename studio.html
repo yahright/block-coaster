@@ -12,7 +12,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 #need span{display:flex;align-items:center;gap:2px}#need img{width:34px;height:26px;object-fit:contain}#need .short{color:#c0392b}
 #boxes{margin-left:auto;border:2px solid #123d3c;border-radius:10px;padding:0 10px;background:white;font-weight:700;display:flex;gap:4px;min-height:40px}#boxes small{color:#c65116;font-size:15px}
 #faults{color:#a3301f;font-size:13px;margin:0 2px 4px;padding:0;list-style:none}
-#keys{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+#keys{display:grid;grid-template-columns:repeat(8,1fr);gap:4px}
 #keys button{height:54px;min-width:0;padding:0;background:white;border:1.5px solid #c9d6d2}
 #keys button{position:relative}#keys i{position:absolute;right:2px;bottom:2px;font:700 11px Arial;font-style:normal;color:#35504a;background:#ffffffd9;border-radius:6px;padding:0 3px}#keys .out{opacity:.35}#keys .out i{color:#c0392b}
 #keys button[aria-pressed=true]{border:3px solid #e2601c;background:#fde9dc}
@@ -24,6 +24,7 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-l
 </style></head><body>
 <div id="bar"><a class="tool" href="./" aria-label="もどる"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></a><div id="verdict" class="none" role="status"></div><span></span>
 <button id="clear" aria-label="ぜんぶ消す"><svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg></button>
+<button id="import" aria-label="ファイルから読み込む"><svg viewBox="0 0 24 24"><path d="M12 15V4M7 9l5-5 5 5M5 20h14"/></svg></button><input id="file" type="file" accept=".json,application/json" hidden>
 <button id="export" aria-label="ファイルに書き出す"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></button>
 <button id="save" aria-label="端末に保存"><svg viewBox="0 0 24 24"><path d="M5 4h11l3 3v13H5zM8 4v5h7V4M8 20v-6h8v6"/></svg></button></div>
 <div id="stage"></div>
