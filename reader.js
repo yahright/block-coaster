@@ -18,7 +18,7 @@ const parts=[["A","\u534A\u5186\u30EC\u30FC\u30EB",2,78,1220,115,96,"\u5927\u304
  </button>
  ${manualResume()?`<div class="tools"><button id="restartBig" aria-label="\u5927\u30B3\u30FC\u30B9\u3092\u6700\u521D\u304B\u3089" onclick="manualPage(0)">${glyph("first")} 1</button></div>`:""}
  <div class="row shelf"><h2>\u7BB1\u306E\u3046\u3089\u306E\uFF17\u30B3\u30FC\u30B9</h2><small></small></div>
- <div class="covers">${t}<a class="card make" href="./studio.html"><span>\uFF0B</span><b>\u30B3\u30FC\u30B9\u3092\u4F5C\u308B</b><small>\u8A2D\u8A08\u30FB\u4FDD\u5B58\u30FB\u5370\u5237</small></a></div>
+ <div class="covers">${t}<a class="card make" href="./studio.html"><span>\uFF0B</span><b>\u30B3\u30FC\u30B9\u3092\u4F5C\u308B</b></a></div>
 
  <div class="tools"><button onclick="installGuide()">\u30DB\u30FC\u30E0\u753B\u9762\u306B\u8FFD\u52A0</button><a href="./short-courses.pdf" target="_blank" rel="noopener">\uFF17\u30B3\u30FC\u30B9\u306EPDF</a></div>`}function bigMenu(){assemblyPage=0,illustrated=!0,galleryMode("BIG","?kit=big"),newView(),rot=.68,elev=.49,zoomLevel=1.13;const t=steps.slice(1).map((e,n)=>{let o=n+1;return(n===0||area(o)!==area(n)?`<h2 class="chapter">${area(o)}</h2>`:"")+`<button class="wide chapterLink" onclick="pieceAt(${firstOf(o)})"><span class="kicker">${pad(o)}</span>${e[2]}<span>\u203A</span></button>`}).join("");$("reader").innerHTML=`<div class="row"><h1>\u5927\u30B3\u30FC\u30B9</h1><small>\u5B8C\u6210\u56F3 \u30FB \u5BF8\u6CD5\u306F\u63A8\u5B9A</small></div>
  <div class="picture" id="stage" data-scene="tower"></div>
