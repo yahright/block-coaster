@@ -90,6 +90,10 @@ body.simple{background:white}
 .grouped #stage{border:none;border-radius:16px;background:linear-gradient(155deg,#fff 15%,#f4f8f8)}
 .grouped #stage canvas,.grouped #stage>svg,.assemblyOverlay{position:absolute;inset:0}
 .assemblyOverlay{pointer-events:none}
+.menuKits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.menuKits button{flex-direction:column;padding:5px 3px;gap:0;border-radius:12px;background:white}
+.menuKits img{width:100%;aspect-ratio:1;object-fit:contain}
+.menuTools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:8px 0}
 /* Picture manual */
 .lego #artBar{align-items:flex-start}
 .lego #stepNumber{font:800 40px/45px Arial;color:#123b40;min-width:48px;text-align:center}
@@ -140,6 +144,6 @@ body.simple{background:white}
  #artNav #spacing button{min-width:31px;padding:2px}
  .grouped .pageArrows{gap:3px}
 }
-</style></head><body><header><b><img src="icon-180.png" alt="">ころころ工房</b><div><button onclick="miniMenu()">コース一覧</button> <button onclick="showPart('E')">３Ｄ部品</button> <button onclick="menu()">目次 ☰</button></div></header><div class="progress"><div id="meter"></div></div><main id="reader"></main><footer><button id="prev" onclick="turn(-1)">← 戻る</button><button class="navinfo" id="pg" onclick="selected==='MINI'?miniContents():menu()"></button><button id="next" class="primary" onclick="turn(1)">次へ →</button></footer>
+</style></head><body><header><b><img src="icon-180.png" alt="">ころころ工房</b><div><button onclick="miniMenu()">コース一覧</button> <button onclick="showPart('E')">３Ｄ部品</button> <button onclick="menu()" aria-label="メニュー">☰</button></div></header><div class="progress"><div id="meter"></div></div><main id="reader"></main><footer><button id="prev" onclick="turn(-1)">← 戻る</button><button class="navinfo" id="pg" onclick="selected==='MINI'?miniContents():menu()"></button><button id="next" class="primary" onclick="turn(1)">次へ →</button></footer>
 <dialog id="modal"><div class="row"><h2 id="mt"></h2><button onclick="$('modal').close()">閉じる ×</button></div><div id="body"></div></dialog>
 <script src="./core.js"></script><script src="./reader.js"></script></body></html>
