@@ -90,6 +90,21 @@ body.simple{background:white}
 .grouped #stage{border:none;border-radius:16px;background:linear-gradient(155deg,#fff 15%,#f4f8f8)}
 .grouped #stage canvas,.grouped #stage>svg,.assemblyOverlay{position:absolute;inset:0}
 .assemblyOverlay{pointer-events:none}
+/* Picture manual */
+.lego #artBar{align-items:flex-start}
+.lego #stepNumber{font:800 40px/45px Arial;color:#123b40;min-width:48px;text-align:center}
+.lego #groupTray{justify-content:flex-start;align-items:flex-end;background:#dcecf8;border:2px solid #8db4d3;border-radius:14px;padding:5px 8px;min-height:45px;gap:4px 8px}
+.lego #groupTray:empty{visibility:hidden}
+.lego #groupTray .groupChip,.lego #groupTray .joinUnit{background:none;padding:0}
+.lego #groupTray[data-type=join],.lego #groupTray[data-type=done]{flex:0 1 auto;margin-right:auto}
+.pillarChip{display:inline-flex;align-items:flex-end;gap:3px;font:700 16px/1.2 Arial;color:#1a3943}
+.pillarChip>span{display:flex;flex-direction:column;align-items:flex-start}
+.pillarChip small{display:flex;gap:3px;font:700 11px Arial}
+.pillarChip .kK{color:#17585d}.pillarChip .kL{color:#6f8620}
+.pillarSheet{position:absolute;inset:0;overflow:auto;display:flex;flex-wrap:wrap;align-items:flex-end;align-content:center;justify-content:center;gap:18px 20px;padding:14px}
+.pillarSheet .pillarChip{font-size:20px}
+.flipMark{position:absolute;left:10px;bottom:10px;color:#c65116}
+.lego .modelChoice b{font-size:13px}
 .grouped #artBar,#groupTray,.groupChip,.joinUnit,#spacing{display:flex;align-items:center;justify-content:center}
 .grouped #artBar{gap:6px}
 .grouped #artBar button,#artNav #spacing button{background:white;color:#356361;min-width:40px}
