@@ -730,7 +730,9 @@ function manualPage(n,preview=false,showWhole=false){
 
 // The standalone and bundled guides keep progress separate by course.
 const $=id=>document.getElementById(id),dims=()=>dim
-const key=k=>assembly.slug+'.v1.'+k
+// A rebuilt course gets a new revision, so that an old page number is not
+// resumed in the changed steps.
+const key=k=>assembly.slug+'.'+(assembly.revision||'v1')+'.'+k
 function read(k,d){try{return JSON.parse(localStorage.getItem(key(k)))??d}catch{return d}}
 function write(k,v){try{localStorage.setItem(key(k),JSON.stringify(v))}catch{}}
 const lastStep=assembly.manual.pages.length-1
@@ -809,7 +811,7 @@ assembly.note=(p,whole)=>{
  if(p.floor&&!whole){
   extra='<div class="positionTools"><button id="floorPlan" onclick="floorPlanView()">接地図</button>'+extra+'</div>'
  }
- const shortcuts=p.type==='preview'&&assembly.extensionUnit?unitShortcuts(p.unit):''
+ const shortcuts=p.type==='preview'&&(assembly.extensionUnit||assembly.slug==='twin-valley-gentle')?unitShortcuts(p.unit):''
  return `<div class="instruction"><div><b>${label}</b><br>${text}</div>${extra}</div>${shortcuts}`
 }
 function floorPlanView(){
